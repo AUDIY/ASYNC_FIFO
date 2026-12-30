@@ -8,7 +8,7 @@ ASYNC_FIFOはFPGAベンダーに依存しない非同期FIFOモジュールで�
 テストベンチはSystemVerilog-2012で記述されています。
 
 ## 開発状況
-![Version](https://img.shields.io/badge/Version-v0.14-green)
+![Version](https://img.shields.io/badge/Version-v0.15-green)
 ![license](https://img.shields.io/badge/license-CERN--OHL--W_v2-blue)
 
 ## 特徴
@@ -43,7 +43,7 @@ ASYNC_FIFOはFPGAベンダーに依存しない非同期FIFOモジュールで�
 - Almost Full/EmptyおよびProgrammable Full/Emptyはその検出の過程でグレイコードをバイナリに変換するため、Fmax確保に不利になる場合があります。不要な場合は未接続とすることで論理合成時に関連する回路が削除されFmaxに有利になる可能性があります。
 
 ## Licensed under CERN-OHL-W v2
-Copyright AUDIY 2026.                                                       
+Copyright AUDIY 2026 - 2027.                                                       
 
 This source describes Open Hardware and is licensed under the CERN-OHL-W v2.
 

@@ -8,7 +8,7 @@ It is written in Verilog-2005 to help understand the internal architecture of as
 The testbench is written in SystemVerilog-2012.
 
 ## Status
-![Version](https://img.shields.io/badge/Version-v0.14-green)
+![Version](https://img.shields.io/badge/Version-v0.15-green)
 ![license](https://img.shields.io/badge/license-CERN--OHL--W_v2-blue)
 
 ## Features  
@@ -54,7 +54,7 @@ These components are licensed under **CERN-OHL-P v2** and are **NOT covered by t
 - Almost Full/Empty and Programmable Full/Empty require Gray-to-binary conversion during detection, which may negatively impact Fmax. If these features are not needed, leaving them unconnected may allow synthesis tools to remove the logic, potentially improving Fmax.
 
 ## Licensed under CERN-OHL-W v2
-Copyright AUDIY 2026.                                                       
+Copyright AUDIY 2026 - 2027.                                                       
 
 This source describes Open Hardware and is licensed under the CERN-OHL-W v2.
 
