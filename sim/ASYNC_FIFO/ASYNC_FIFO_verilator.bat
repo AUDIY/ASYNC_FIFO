@@ -1,7 +1,8 @@
 :@echo off
 
 wsl verilator --cc --binary --timing --trace-vcd --trace-params --trace-structs ^
---trace-underscore -Wno-WIDTHEXPAND -Wno-TIMESCALEMOD -Wno-WIDTHTRUNC -Wno-INITIALDLY --assert --coverage ^
+--trace-underscore -Wno-WIDTHEXPAND -Wno-TIMESCALEMOD -Wno-WIDTHTRUNC -Wno-INITIALDLY ^
+-Wno-UNOPTFLAT --assert --coverage ^
 -I../../src/ASYNC_FIFO ^
 -I../../src/ASYNC_FIFO_ADDR_CTRL ^
 -I../../src/AUDIY_Verilog_IP/ARESETN_SYNC ^
